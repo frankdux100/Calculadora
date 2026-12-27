@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+
+    <string name="key_0">cero</string>
+    <string name="key_1">uno</string>
+    <string name="key_2">dos</string>
+    <string name="key_3">tres</string>
+    <string name="key_4">cuatro</string>
+    <string name="key_5">cinco</string>
+    <string name="key_6">seis</string>
+    <string name="key_7">siete</string>
+    <string name="key_8">ocho</string>
+    <string name="key_9">nueve</string>
+    <string name="key_point">punto decimal</string>
+    <string name="key_plus">más</string>
+    <string name="key_minus">menos</string>
+    <string name="key_times">por</string>
+    <string name="key_divide">dividido entre</string>
+    <string name="key_equals">igual</string>
+    <string name="key_clear">borrar todo</string>
+    <string name="key_sign">cambiar signo</string>
+    <string name="key_percent">por ciento</string>
+    <string name="key_backspace">borrar último</string>
+    <string name="key_sin">seno</string>
+    <string name="key_cos">coseno</string>
+    <string name="key_tan">tangente</string>
+    <string name="key_root">raíz cuadrada</string>
+    <string name="key_square">al cuadrado</string>
+    <string name="key_pi">pi</string>
+    <string name="key_open">abrir paréntesis</string>
+    <string name="key_close">cerrar paréntesis</string>
+
+    <string name="spoken_expression">Operación: %1$s</string>
+    <string name="spoken_result">Resultado: %1$s</string>
+    <string name="spoken_no_result">Sin resultado todavía</string>
+
+    <string name="scientific_open">Mostrar funciones científicas</string>
+    <string name="scientific_close">Ocultar funciones científicas</string>
+    <string name="angle_deg">Ángulos en grados. Cambiar a radianes</string>
+    <string name="angle_rad">Ángulos en radianes. Cambiar a grados</string>
+    <string name="theme_to_light">Cambiar a modo claro</string>
+    <string name="theme_to_dark">Cambiar a modo oscuro</string>
+
+    <string name="history">Historial</string>
+    <string name="history_open">Abrir historial</string>
+    <string name="history_recall">recuperar este cálculo</string>
+    <string name="history_empty">Aquí aparecerán tus cálculos cuando pulses =</string>
+    <string name="history_clear">Borrar todo</string>
+    <string name="history_clear_title">¿Borrar el historial?</string>
+    <string name="history_clear_message">Se eliminarán todos los cálculos guardados. No se puede deshacer.</string>
+    <string name="cancel">Cancelar</string>
+</resources>
